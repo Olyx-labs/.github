@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="160" height="160" alt="Olyx logo" src="https://github.com/user-attachments/assets/6704a659-dd7d-4aa5-8b9b-2d55a127e7f2" />
+<img width="594" height="603" alt="Olyx-logo" src="https://github.com/user-attachments/assets/6aeabc6b-e2bc-4d3b-98b3-b60327bfe302" />
 
 # Olyx Labs
 
