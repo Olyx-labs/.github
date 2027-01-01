@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="594" height="603" alt="Olyx-logo" src="https://github.com/user-attachments/assets/6aeabc6b-e2bc-4d3b-98b3-b60327bfe302" />
-
 # Olyx Labs
 
 **Tools for connecting, inspecting AI applications.**
