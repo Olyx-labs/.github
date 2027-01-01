@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olyx
+# Olyx Labs
 
 **Tools for connecting, inspecting AI applications.**
 
